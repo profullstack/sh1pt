@@ -4246,7 +4246,7 @@ importers:
         version: 0.5.1
       '@profullstack/footer':
         specifier: latest
-        version: 0.6.20(react@19.3.1)
+        version: 0.7.2(react@19.3.1)
       '@profullstack/profile':
         specifier: 0.1.6
         version: 0.1.6(react@19.3.1)
@@ -4263,8 +4263,8 @@ importers:
         specifier: ^0.5.0
         version: 0.5.0(@supabase/ssr@0.12.7(@supabase/supabase-js@2.118.0(@opentelemetry/api@1.10.0)))(next@16.4.3(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@profullstack/x402-gateway':
-        specifier: ^0.18.4
-        version: 0.18.4
+        specifier: ^0.20.0
+        version: 0.20.0
       '@supabase/ssr':
         specifier: ^0.12.7
         version: 0.12.7(@supabase/supabase-js@2.118.0(@opentelemetry/api@1.10.0))
@@ -5050,8 +5050,8 @@ packages:
   '@profullstack/emailer@1.0.3':
     resolution: {integrity: sha512-VyAtCcfnSI6LOwJvWogCr3ZNmEsaZw+iuWrqnosLsdcKsbRyCrCmXigMNZJZEjlgYlR+lK//PwNPG+xtCFvWAw==}
 
-  '@profullstack/footer@0.6.20':
-    resolution: {integrity: sha512-JEB1hZCKSKRro6EI95JMUM4lBX39DUKk6i5ukcKpgeCo+jxwBYcUGiHBrDTdd0/n46M1ECOG4IrDHjgFNGmvGQ==}
+  '@profullstack/footer@0.7.2':
+    resolution: {integrity: sha512-2Va4LEsVM7PJEGkiNaSn//Zbp3u/EP1jhJff0Q8WfhKZJieUxqXPZZGv0R3qQjy4qiFMNYQATuNXM4ZXNXsVpA==}
     engines: {node: '>=18'}
     hasBin: true
     peerDependencies:
@@ -5113,8 +5113,8 @@ packages:
       react:
         optional: true
 
-  '@profullstack/x402-gateway@0.18.4':
-    resolution: {integrity: sha512-Glff1R6FvaYbiZK+zJv+vB11DOxUU7zQt9yIw/aLrVnta9OTqkULnGzqLy62egL6BZbxtVfW3kx/yHXiZOKVAw==}
+  '@profullstack/x402-gateway@0.20.0':
+    resolution: {integrity: sha512-gdOAsrxwBw4REZJHSpFR8HnC5lmuqQJGDPV8SAqZX6CQTi4HY7ztwysGcd9dp70EDYugYcHERC5hIrFtAFi1dA==}
     engines: {node: '>=20.11'}
 
   '@protobufjs/aspromise@1.1.2':
@@ -8877,7 +8877,7 @@ snapshots:
 
   '@profullstack/emailer@1.0.3': {}
 
-  '@profullstack/footer@0.6.20(react@19.3.1)':
+  '@profullstack/footer@0.7.2(react@19.3.1)':
     optionalDependencies:
       react: 19.3.1
 
@@ -8905,7 +8905,7 @@ snapshots:
       next: 16.4.3(@opentelemetry/api@1.10.0)(@types/node@26.6.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
-  '@profullstack/x402-gateway@0.18.4':
+  '@profullstack/x402-gateway@0.20.0':
     dependencies:
       '@profullstack/keys': 0.1.0
 

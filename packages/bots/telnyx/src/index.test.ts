@@ -35,6 +35,15 @@ describe('bot-telnyx REST behavior', () => {
     });
   });
 
+  it('refuses to text anything that mentions crypto, before calling Telnyx', async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal('fetch', fetchMock);
+    await expect(
+      bot.send(ctx(), '+15559876543', { text: 'Your Bitcoin wallet is ready' }, { from: '+15551234567' }),
+    ).rejects.toThrow(/crypto/);
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
   it('dials voice calls and queues speak commands', async () => {
     const calls: Array<{ url: string; init: RequestInit }> = [];
     vi.stubGlobal('fetch', vi.fn(async (url: string, init: RequestInit) => {

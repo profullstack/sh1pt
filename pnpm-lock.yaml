@@ -390,6 +390,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/ai/hopscotch:
+    dependencies:
+      '@profullstack/sh1pt-core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/ai/inception:
     dependencies:
       '@profullstack/sh1pt-core':

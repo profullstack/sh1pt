@@ -41,7 +41,7 @@ export const CATEGORIES: readonly AdapterCategory[] = [
       'arcee', 'atlascloud', 'azure', 'baidu', 'baseten', 'cerebras',
       'c0mpute', 'cheaperinference', 'chutes', 'clarifai', 'claude', 'cloudflare', 'cohere', 'deepinfra',
       'deepseek', 'featherless', 'fireworks', 'friendli', 'gemini',
-      'gmicloud', 'google-vertex', 'groq', 'inception', 'inceptron',
+      'gmicloud', 'google-vertex', 'groq', 'hopscotch', 'inception', 'inceptron',
       'infermatic', 'inflection', 'ionet', 'kimi', 'liquid', 'litellm', 'mancer',
       'minimax', 'mistral', 'moonshot', 'morph', 'nebius', 'nextbit',
       'novita', 'openai', 'openinference', 'parasail', 'perceptron',

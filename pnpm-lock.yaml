@@ -576,6 +576,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/ai/trustedrouter:
+    dependencies:
+      '@profullstack/sh1pt-core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/ai/venice:
     dependencies:
       '@profullstack/sh1pt-core':

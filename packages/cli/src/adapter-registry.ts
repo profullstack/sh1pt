@@ -46,7 +46,7 @@ export const CATEGORIES: readonly AdapterCategory[] = [
       'minimax', 'mistral', 'moonshot', 'morph', 'nebius', 'nextbit',
       'novita', 'openai', 'openinference', 'parasail', 'perceptron',
       'perplexity', 'phala', 'qwen', 'reka', 'relace', 'sambanova',
-      'siliconflow', 'stepfun', 'switchpoint', 'together', 'venice',
+      'siliconflow', 'stepfun', 'switchpoint', 'together', 'trustedrouter', 'venice',
       'wandb', 'xai', 'xiaomi', 'zai',
     ],
   },

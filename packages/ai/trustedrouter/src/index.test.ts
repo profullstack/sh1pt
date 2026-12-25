@@ -50,6 +50,7 @@ describe('TrustedRouter OpenAI-compatible generation', () => {
     const [url, request] = call!;
     expect(url).toBe('https://api.trustedrouter.com/v1/chat/completions');
     expect(request.headers.authorization).toBe('Bearer test-key');
+    expect(request.headers['x-title']).toBe('sh1pt');
     expect(JSON.parse(request.body)).toEqual({
       model: 'anthropic/claude-sonnet-5.6',
       messages: [

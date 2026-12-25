@@ -71,6 +71,7 @@ export default defineAi<Config>({
       headers: {
         authorization: `Bearer ${apiKey}`,
         'content-type': 'application/json',
+        'x-title': 'sh1pt',
       },
       body: JSON.stringify({
         model,
@@ -97,9 +98,9 @@ export default defineAi<Config>({
   setup: tokenSetup<Config>({
     secretKey: 'TRUSTEDROUTER_API_KEY',
     label: 'TrustedRouter',
-    vendorDocUrl: 'https://trustedrouter.com/docs',
+    vendorDocUrl: 'https://trustedrouter.com/docs?utm_source=sh1pt',
     steps: [
-      'Sign in at https://trustedrouter.com/console/api-keys and create an API key',
+      'Sign in at https://trustedrouter.com/console/api-keys?utm_source=sh1pt and create an API key',
       'Copy the key (it is usually shown once)',
       'Paste below; sh1pt encrypts it in the vault',
     ],

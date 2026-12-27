@@ -450,6 +450,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/ai/martllm:
+    dependencies:
+      '@profullstack/sh1pt-core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/ai/minimax:
     dependencies:
       '@profullstack/sh1pt-core':

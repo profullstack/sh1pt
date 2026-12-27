@@ -43,7 +43,7 @@ export const CATEGORIES: readonly AdapterCategory[] = [
       'deepseek', 'featherless', 'fireworks', 'friendli', 'gemini',
       'gmicloud', 'google-vertex', 'groq', 'hopscotch', 'inception', 'inceptron',
       'infermatic', 'inflection', 'ionet', 'kimi', 'liquid', 'litellm', 'mancer',
-      'minimax', 'mistral', 'moonshot', 'morph', 'nebius', 'nextbit',
+      'martllm', 'minimax', 'mistral', 'moonshot', 'morph', 'nebius', 'nextbit',
       'novita', 'openai', 'openinference', 'parasail', 'perceptron',
       'perplexity', 'phala', 'qwen', 'reka', 'relace', 'sambanova',
       'siliconflow', 'stepfun', 'switchpoint', 'together', 'venice',

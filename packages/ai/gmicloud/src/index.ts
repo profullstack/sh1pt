@@ -10,13 +10,13 @@ const trimTrailingSlash = (value: string) => value.replace(/\/+$/, '');
 export default defineAi<Config>({
   id: 'ai-gmicloud',
   label: 'GMICloud',
-  defaultModel: 'deepseek-ai/DeepSeek-R1',
-  models: ['deepseek-ai/DeepSeek-R1'],
+  defaultModel: 'deepseek-ai/DeepSeek-V3.2',
+  models: ['deepseek-ai/DeepSeek-V3.2'],
 
   async generate(ctx, prompt, opts, config) {
     const apiKey = ctx.secret('GMI_API_KEY');
     if (!apiKey) throw new Error('GMI_API_KEY not in vault');
-    const model = opts.model ?? 'deepseek-ai/DeepSeek-R1';
+    const model = opts.model ?? 'deepseek-ai/DeepSeek-V3.2';
     ctx.log(`gmicloud · model=${model} · ${prompt.length} chars in`);
     if (ctx.dryRun) return { text: '[dry-run]', model };
 

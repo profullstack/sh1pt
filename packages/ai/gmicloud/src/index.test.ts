@@ -21,7 +21,7 @@ describe('GMICloud chat completions generation', () => {
 
     const result = await adapter.generate(ctx({ GMI_API_KEY: 'test-gmi-key' }, true), 'hello', {}, {});
 
-    expect(result).toEqual({ text: '[dry-run]', model: 'deepseek-ai/DeepSeek-R1' });
+    expect(result).toEqual({ text: '[dry-run]', model: 'deepseek-ai/DeepSeek-V3.2' });
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
@@ -30,7 +30,7 @@ describe('GMICloud chat completions generation', () => {
       ok: true,
       json: async () => ({
         choices: [{ message: { content: 'hi from gmi' } }],
-        model: 'deepseek-ai/DeepSeek-R1',
+        model: 'deepseek-ai/DeepSeek-V3.2',
         usage: { prompt_tokens: 10, completion_tokens: 6 },
       }),
     });
@@ -49,7 +49,7 @@ describe('GMICloud chat completions generation', () => {
     expect(request.headers.authorization).toBe(['Bearer', 'test-gmi-key'].join(' '));
     expect(request.headers['content-type']).toBe('application/json');
     expect(JSON.parse(request.body)).toEqual({
-      model: 'deepseek-ai/DeepSeek-R1',
+      model: 'deepseek-ai/DeepSeek-V3.2',
       messages: [
         { role: 'system', content: 'be brief' },
         { role: 'user', content: 'hello' },
@@ -60,7 +60,7 @@ describe('GMICloud chat completions generation', () => {
     });
     expect(result).toEqual({
       text: 'hi from gmi',
-      model: 'deepseek-ai/DeepSeek-R1',
+      model: 'deepseek-ai/DeepSeek-V3.2',
       inputTokens: 10,
       outputTokens: 6,
     });

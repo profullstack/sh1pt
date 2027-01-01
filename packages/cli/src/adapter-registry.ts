@@ -37,7 +37,7 @@ export const CATEGORIES: readonly AdapterCategory[] = [
     pkgPrefix: '@profullstack/sh1pt-ai',
     description: 'AI API providers for content generation — Claude (Anthropic), OpenAI, Qwen, Gemini, and BYOK providers',
     adapters: [
-      'ai21', 'aionlabs', 'akashml', 'alibaba-cloud', 'amazon-bedrock',
+      'ai21', 'aiapi-network', 'aionlabs', 'akashml', 'alibaba-cloud', 'amazon-bedrock',
       'arcee', 'atlascloud', 'azure', 'baidu', 'baseten', 'cerebras',
       'c0mpute', 'cheaperinference', 'chutes', 'clarifai', 'claude', 'cloudflare', 'cohere', 'deepinfra',
       'deepseek', 'featherless', 'fireworks', 'friendli', 'gemini',

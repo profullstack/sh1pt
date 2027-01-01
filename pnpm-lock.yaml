@@ -234,6 +234,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/ai/aiapi-network:
+    dependencies:
+      '@profullstack/sh1pt-core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/ai/aionlabs:
     dependencies:
       '@profullstack/sh1pt-core':
